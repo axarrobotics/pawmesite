@@ -29,7 +29,7 @@ const Footer = () => {
           </div>
 
           <div className="lg:col-span-2 flex flex-col items-center lg:items-end">
-            <h3 className="font-headline font-semibold text-lg mb-2">Stay Updated</h3>
+            <h3 className="font-headline font-semibold text-lg mb-2">Subscribe to our Newsletter</h3>
             <p className="text-muted-foreground mb-4 text-center lg:text-right">Subscribe to our newsletter for the latest updates and offers.</p>
             <NewsletterForm />
           </div>
